@@ -23,8 +23,8 @@ Utilizing clustering techniques to segment customers based on buying behavior, e
 
 ## 🔗 Connect with Me  
 Feel free to reach out for any collaboration opportunities!  
-- Email: [your-email@example.com]  
-- LinkedIn: [your-linkedin-profile]  
+- Email: Ernestoaguiga@gmail.com  
+- LinkedIn: www.linkedin.com/in/ernesto-aguilar-gallardo-2359263a5 
 - GitHub: [Ernestoaguiga](https://github.com/Ernestoaguiga)  
 
 ## 🗓️ Last Updated: 2026-02-15 03:42:38  
